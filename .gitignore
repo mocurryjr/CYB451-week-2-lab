@@ -1,0 +1,18 @@
+# Lab capture files (may be large)
+*.pcap
+*.pcapng
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Temporary files
+*.tmp
+*.log
+
+# Personal files
+*.pdf
+*.docx
+*.doc
+
